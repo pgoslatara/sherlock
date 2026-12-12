@@ -9,6 +9,7 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -16,7 +17,6 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -29,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -45,4 +44,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
