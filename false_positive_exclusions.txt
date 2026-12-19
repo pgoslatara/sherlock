@@ -4,22 +4,26 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Championat
+BabyRu
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
+Houzz
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -42,6 +46,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
