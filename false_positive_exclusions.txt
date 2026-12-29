@@ -1,26 +1,24 @@
 APClips
 Airliners
 AniWorld
-Anilist
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -48,3 +46,4 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
+xHamster
