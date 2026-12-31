@@ -3,12 +3,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-BoardGameGeek
 Championat
 Chatujme.cz
 Codecademy
-Coders Rank
 Codolio
 DMOJ
 DeviantArt
@@ -18,6 +15,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Kongregate
 Linktree
 Memrise
@@ -34,11 +32,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
